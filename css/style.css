@@ -1,0 +1,75 @@
+*{
+    margin: 0;
+    padding: 0;
+    background-color:red; (152, 161, 241);
+}
+
+li{
+    list-style: none;
+}
+
+a{
+    text-decoration: none;
+}
+
+.menu{
+    height: 70px;
+    /* background-color: rgb(53, 52, 52); */
+}
+
+.menu ul li{
+    float: left;
+    line-height: 70px;
+    position: relative;
+}
+
+
+.menu ul li a{
+    color: white;
+    text-transform: capitalize;
+    font-weight: 500;
+    font-size: 20px;
+    padding: 0 50px;
+    display: block;
+    transition: 0.3s linear;
+    background-color: rgb(53, 52, 52);
+}
+
+.menu ul li a:hover{
+    background-color: purple;
+    color: black;
+}
+
+.menu ul li ul{
+    position: absolute;
+    background-color: rgb(53, 52, 52);
+    width: 170px;
+    visibility: hidden;
+}
+
+.menu ul li:hover > ul{
+    visibility: visible;
+}
+
+.menu ul li ul li{
+    width: 100%;
+}
+
+.menu ul li ul li a{
+    padding: 0;
+    text-align: center;
+}
+
+.menu ul li ul li ul{
+    position: absolute;
+    top: 0; 
+    left: 100%;
+}
+ 
+
+nav{
+
+    he
+   
+    margin: 0 auto;
+}
